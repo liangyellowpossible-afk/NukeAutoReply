@@ -38,8 +38,8 @@ dependencies {
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3'
     implementation 'com.google.code.gson:gson:2.10.1'
     
-    // Xposed API - from JitPack (correct coordinates)
-    compileOnly 'com.github.rovo89:XposedBridgeApi:82'
+    // Xposed API - from LSPosed (on Maven Central, no auth needed)
+    compileOnly 'org.lsposed:xsposed-api:0.5.1'
     
     testImplementation 'junit:junit:4.13.2'
     androidTestImplementation 'androidx.test.ext:junit:1.1.5'
