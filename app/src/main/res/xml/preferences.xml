@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <SwitchPreferenceCompat
+        android:key="enabled"
+        android:title="@string/pref_enabled"
+        android:summary="@string/pref_enabled_summary"
+        android:defaultValue="true" />
+
+    <EditTextPreference
+        android:key="target_names"
+        android:title="@string/pref_target_names"
+        android:summary="@string/pref_target_names_summary"
+        android:defaultValue="楛"
+        android:dialogTitle="目标联系人昵称(逗号分隔)" />
+
+    <EditTextPreference
+        android:key="target_wxids"
+        android:title="@string/pref_target_wxids"
+        android:summary="@string/pref_target_wxids_summary"
+        android:defaultValue="ydou-919,x_kii9"
+        android:dialogTitle="目标微信ID(逗号分隔)" />
+
+    <EditTextPreference
+        android:key="reply_delay"
+        android:title="@string/pref_reply_delay"
+        android:summary="@string/pref_reply_delay_summary"
+        android:defaultValue="1200"
+        android:inputType="number"
+        android:dialogTitle="回复延迟(毫秒)" />
+
+    <EditTextPreference
+        android:key="active_interval"
+        android:title="@string/pref_active_interval"
+        android:summary="@string/pref_active_interval_summary"
+        android:defaultValue="15"
+        android:inputType="number"
+        android:dialogTitle="主动发消息间隔(分钟，0关闭)" />
+
+    <Preference
+        android:key="test_reply"
+        android:title="@string/pref_test_reply"
+        android:summary="@string/pref_test_reply_summary"
+        android:icon="@android:drawable/ic_menu_play_clip" />
+
+</PreferenceScreen>

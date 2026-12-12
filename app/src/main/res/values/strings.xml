@@ -1,5 +1,18 @@
 <resources>
     <string name="app_name">NukeAutoReply</string>
     <string name="module_name">傲娇自动回复</string>
-    <string name="module_desc">傲娇M属性 | 称呼:主人 | 主动找话题 | 爱发颜文字 | 微信:ydou-919(楛)</string>
+    <string name="module_desc">傲娇M属性 | 称呼:主人 | 主动找话题 | 爱发颜文字 | 微信:ydou-919,x_kii9(楛)</string>
+    
+    <string name="pref_enabled">启用模块</string>
+    <string name="pref_enabled_summary">开启后自动监听并回复消息</string>
+    <string name="pref_target_names">目标联系人昵称(逗号分隔)</string>
+    <string name="pref_target_names_summary">只对这些昵称的人自动回复，留空则对所有回复</string>
+    <string name="pref_target_wxids">目标微信ID(逗号分隔)</string>
+    <string name="pref_target_wxids_summary">微信ID: ydou-919, x_kii9</string>
+    <string name="pref_reply_delay">回复延迟(ms)</string>
+    <string name="pref_reply_delay_summary">模拟人类打字延迟，建议800-2000</string>
+    <string name="pref_active_interval">主动发消息间隔(分钟)</string>
+    <string name="pref_active_interval_summary">多久主动找一次话题，0关闭</string>
+    <string name="pref_test_reply">测试回复</string>
+    <string name="pref_test_reply_summary">点击测试人设回复效果</string>
 </resources>
