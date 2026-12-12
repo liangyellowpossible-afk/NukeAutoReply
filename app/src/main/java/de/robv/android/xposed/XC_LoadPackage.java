@@ -4,7 +4,7 @@ public class XC_LoadPackage {
     public static class LoadPackageParam {
         public String packageName;
         public ClassLoader classLoader;
-        public android.app.ApplicationInfo appInfo;
+        public Object appInfo;  // android.app.ApplicationInfo
         public boolean isFirstApplication;
     }
 }
