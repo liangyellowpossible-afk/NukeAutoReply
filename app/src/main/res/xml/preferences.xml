@@ -41,6 +41,6 @@
         android:key="test_reply"
         android:title="@string/pref_test_reply"
         android:summary="@string/pref_test_reply_summary"
-        android:icon="@android:drawable/ic_menu_play_clip" />
+        android:icon="@android:drawable/ic_media_play" />
 
 </PreferenceScreen>
