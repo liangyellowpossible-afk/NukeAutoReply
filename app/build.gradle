@@ -37,8 +37,7 @@ dependencies {
     implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3'
     implementation 'com.google.code.gson:gson:2.10.1'
     
-    // Xposed API - official, on Maven Central
-    compileOnly 'de.robv.android.xposed:api:82'
+    // Xposed API - embedded in source, no external dependency needed
     
     testImplementation 'junit:junit:4.13.2'
     androidTestImplementation 'androidx.test.ext:junit:1.1.5'
